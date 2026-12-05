@@ -1,6 +1,8 @@
 # NEXLEVR-Social-Media-Analytics
 Social Media Performance Analysis and Insights using Excel and Power Query
 Social Media Performance Analysis and Insights
+![Social Media Analytics Dashboard]
+(Social_Media_Dashboard.jpg)
 
 Project Overview
 
